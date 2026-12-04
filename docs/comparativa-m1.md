@@ -14,7 +14,10 @@ Las dos recibieron exactamente el mismo prompt.
 | Tests (¿pasan? ¿cubren casos borde?) | Pasan 3 de 3. Cubren los 3 casos pedidos, sin casos borde extra. | Pasan 3 de 3. Cubren los 3 casos pedidos, sin casos borde extra. |
 | Fidelidad a AGENTS.md | Sin `any`, nombres y mensajes en español, comentario explicativo y tipo exportado. Solo tocó los 2 archivos pedidos. Solo corrió `npm test`, no `tsc`. | Sin `any`, en español. Tocó solo los 2 archivos pedidos. Corrió `npm test` y `tsc --noEmit`. No exportó la interfaz `ItemCarrito`. |
 
-Evidencia: capturas de `npm test` de ambas ramas (3 passed) y salida vacía de `npx tsc --noEmit` en la rama B.
+Evidencia:
+
+![Tests con Gemini](evidencia-gemini.png)
+![Tests con GitHub Copilot](evidencia-githubcopilot.png)
 
 ## Qué acepté, qué corregí y por qué
 Acepté el código de las dos herramientas sin cambios, porque cumplen lo pedido: los 3 tests pasan, el proyecto compila con `tsc --noEmit` y el mensaje de error es exactamente "Cantidad inválida".
