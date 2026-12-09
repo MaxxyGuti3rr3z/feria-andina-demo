@@ -243,6 +243,6 @@ Los errores se construyen en `errors/AppError.ts` y se convierten en respuestas 
 ## 6. Decisiones y reglas complementarias
 
 - **Cálculo del pedido:** el servidor toma `precio_unitario` de `producto.precio` al crear el pedido y calcula `total` como la suma de `precio_unitario * cantidad` de todos los ítems. El cliente nunca envía precios.
-- **Stock:** [elegí una: "se descuenta al crear el pedido" / "no se descuenta en el MVP"].
+- **Stock:** se descuenta al crear el pedido, en la misma transacción, y se devuelve si el pedido pasa a cancelado.
 - **Formato de errores:** todas las respuestas de error devuelven `{ "error": "mensaje en español" }` con el código HTTP correspondiente.
 - **Regla de cooperativa:** se verifica solo al crear el pedido, porque no hay endpoint para modificar ítems.
