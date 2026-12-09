@@ -342,7 +342,6 @@ Representación de pedido
 Para cada endpoint listá qué se valida (campos, tipos, rangos, reglas de negocio como transiciones válidas de estado) y con qué código HTTP y mensaje en español responde cada error. Indicá en qué archivo vive cada validación.
 
 - Qué revisé: que cada error del contrato tuviera validación, archivo, código HTTP y mensaje en español, y que formato y negocio estuvieran en la capa correcta.
-- Qué corregí y por qué: [ej. incorporé la carpeta `errors/` a la estructura, porque la respuesta la usaba y no figuraba en el paso anterior].
 
 ### Paso 5 · Documento final y verificación de consistencia
 - Prompt: pedí juntar todo en un solo documento y verificar que modelo, endpoints y errores fueran consistentes.
