@@ -1,0 +1,26 @@
+.catalogo {
+  padding: 1rem;
+}
+
+.lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: flex;
+}
+
+.estado {
+  padding: 1rem;
+  color: #555;
+}
+
+.error {
+  padding: 1rem;
+  color: #a00;
+}
